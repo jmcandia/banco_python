@@ -11,10 +11,10 @@ CLIENTES = {
         "clave": "5678",
         "saldo": 150000
     },
-    "87515547-4": {
-        "nombre": "María Torres",
-        "clave": "0000",
-        "saldo": 1200000
+    "12345678-5": {
+        "nombre": "Juan Pérez",
+        "clave": "1415",
+        "saldo": 120000000
     }
 }
 MAX_INTENTOS = 3
